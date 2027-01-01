@@ -146,6 +146,23 @@ Ten or more distinct ports trigger a possible port-scan alert.
 
 Note: Port-scan detection is currently implemented through recorded port events and simulation. The Windows failed-login collector does not itself collect network connection events.
 
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Windows Security Event Log] --> B[collector.py]
+    B --> C[detector.py]
+    C --> D[database.py]
+    D --> E[(SQLite Database)]
+    E --> F[dashboard.py - Flask]
+    F --> G[Web Browser Dashboard]
+
+    H[Port Scan Event Input] --> C
+
+```
+
+
 ## Security and Privacy
 
 - Designed for local learning and monitoring.
