@@ -124,6 +124,12 @@ Open the dashboard:
 http://127.0.0.1:5000
 ```
 
+## Dashboard Preview
+
+![Mini SOC Dashboard](screenshots/mini-soc-dashboard.png)
+
+
+
 ## Detection Logic
 
 ### Brute-force detection
